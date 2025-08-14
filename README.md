@@ -31,7 +31,6 @@ Pixel Predict/
 ├── binary_number.ico       # Project icon
 ├── creating_dataset.py     # Script to create dataset
 ├── main.py                 # Main script to run the model
-├── Metrices For different... # Evaluation metrics files
 ├── mnist_binary.csv        # CSV of binary MNIST data
 ├── My_model.keras          # Trained model file
 ├── README.md               # Project documentation
