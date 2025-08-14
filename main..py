@@ -71,7 +71,7 @@ def detect_number():
     vec_img =  np.array(img_28,dtype=np.uint8)
     # thresholding
     vec_img =(vec_img >= 128).astype(np.uint8) * 255
-    print(vec_img)
+    # print(vec_img)
     
     vec_img = vec_img.reshape(1,-1) 
     
