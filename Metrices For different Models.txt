@@ -1,0 +1,142 @@
+First layer = 10 units Second Layer = 5 units
+------------------------------
+Training Accuracy
+------------------------------
+Accuracy:       100.00 %
+Recall:         100.00 %
+percision:      100.00 %
+F1 score:       100.00 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              3311    0
+Yes             0       3741
+------------------------------------------------------------
+Test Accuracy
+------------------------------
+Accuracy:       99.83 %
+Recall:         99.89 %
+percision:      99.79 %
+F1 score:       99.84 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              820     2
+Yes             1       941
+------------------------------
+First layer = 15 units Second Layer = 10 units
+------------------------------
+Neural Network binary classification
+------------------------------
+Training Accuracy
+------------------------------
+Accuracy:       100.00 %
+Recall:         100.00 %
+percision:      100.00 %
+F1 score:       100.00 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              3311    0
+Yes             0       3741
+------------------------------------------------------------
+Test Accuracy
+------------------------------
+Accuracy:       99.83 %
+Recall:         100.00 %
+percision:      99.68 %
+F1 score:       99.84 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              821     3
+Yes             0       940
+------------------------------
+First layer = 20 units Second Layer = 10 units
+------------------------------
+Neural Network binary classification
+------------------------------
+Training Accuracy
+------------------------------
+Accuracy:       100.00 %
+Recall:         100.00 %
+percision:      100.00 %
+F1 score:       100.00 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              3311    0
+Yes             0       3741
+------------------------------
+------------------------------------------------------------
+Test Accuracy
+------------------------------
+Accuracy:       99.89 %
+Recall:         100.00 %
+percision:      99.79 %
+F1 score:       99.89 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              821     2
+Yes             0       941
+------------------------------
+
+First layer = 25 units Second Layer = 15 units
+------------------------------
+Neural Network binary classification
+------------------------------
+Training Accuracy
+------------------------------
+Accuracy:       100.00 %
+Recall:         100.00 %
+percision:      100.00 %
+F1 score:       100.00 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              3311    0
+Yes             0       3741
+------------------------------
+------------------------------------------------------------
+Test Accuracy
+------------------------------
+Accuracy:       99.83 %
+Recall:         100.00 %
+percision:      99.68 %
+F1 score:       99.84 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              821     3
+Yes             0       940
+------------------------------
+First layer = 30 units Second Layer = 20 units
+------------------------------
+Neural Network binary classification
+------------------------------
+Training Accuracy
+------------------------------
+Accuracy:       100.00 %
+Recall:         100.00 %
+percision:      100.00 %
+F1 score:       100.00 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              3311    0
+Yes             0       3741
+------------------------------
+------------------------------------------------------------
+Test Accuracy
+------------------------------
+Accuracy:       99.77 %
+Recall:         100.00 %
+percision:      99.58 %
+F1 score:       99.79 %
+confusion matrix:
+----------------
+Actual Value    No      Yes
+No              821     4
+Yes             0       939
+------------------------------
